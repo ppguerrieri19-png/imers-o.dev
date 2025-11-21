@@ -1,0 +1,79 @@
+[
+  {
+    "nome": "JavaScript",
+    "descrição": "Linguagem de programação versátil para desenvolvimento web front-end e back-end.",
+    "ano": 1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+  },
+  {
+    "nome": "Python",
+    "descrição": "Ideal para ciência de dados, automação, e desenvolvimento web com frameworks como Django.",
+    "ano": 1991,
+    "link": "https://www.python.org/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+  },
+  {
+    "nome": "React",
+    "descrição": "Biblioteca JavaScript para construir interfaces de usuário interativas e componentizadas.",
+    "ano": 2013,
+    "link": "https://react.dev/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+  },
+  {
+    "nome": "CSS",
+    "descrição": "Linguagem de folha de estilos usada para descrever a apresentação de um documento escrito em HTML.",
+    "ano": 1996,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/CSS",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+  },
+  {
+    "nome": "HTML",
+    "descrição": "Linguagem de marcação padrão para criar páginas e aplicativos da web.",
+    "ano": 1993,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/HTML",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+  },
+  {
+    "nome": "Node.js",
+    "descrição": "Ambiente de execução JavaScript que permite executar código JavaScript no lado do servidor.",
+    "ano": 2009,
+    "link": "https://nodejs.org/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+  },
+  {
+    "nome": "TypeScript",
+    "descrição": "Superset do JavaScript que adiciona tipagem estática opcional à linguagem.",
+    "ano": 2012,
+    "link": "https://www.typescriptlang.org/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+  },
+  {
+    "nome": "Java",
+    "descrição": "Linguagem robusta, orientada a objetos, popular para aplicações empresariais e Android.",
+    "ano": 1995,
+    "link": "https://www.java.com/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+  },
+  {
+    "nome": "C#",
+    "descrição": "Linguagem moderna da Microsoft para desenvolvimento de aplicações Windows, web e jogos com Unity.",
+    "ano": 2000,
+    "link": "https://docs.microsoft.com/pt-br/dotnet/csharp/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"
+  },
+  {
+    "nome": "Go",
+    "descrição": "Linguagem de programação compilada e concorrente desenvolvida pelo Google.",
+    "ano": 2009,
+    "link": "https://golang.org/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg"
+  },
+  {
+    "nome": "Angular",
+    "descrição": "Framework de desenvolvimento de aplicações web baseado em TypeScript, liderado pelo Google.",
+    "ano": 2016,
+    "link": "https://angular.io/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg"
+  }
+]
